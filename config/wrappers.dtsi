@@ -193,16 +193,17 @@
  * GAMING2 LAYER - F-keys and Numbers (for boards without numrow like Cradio)
  * --------------------------------------------------------------------------
  *  1     2     3     4     5          6     7     8     9     0
- *  F1    F2    F3    F4    F5         F6    F7    F8    F9    F10
- *  F11   F12   _     _     PrtSc      _     _     _     _     _
+ *  F1    F2    F3    F4    F5         LEFT  DOWN  UP    RIGHT _
+ *  F11   F12   _     _     PrtSc      F6    F7    F8    F9    F10
  */
 #define ___GAMING2_L1___ &kp N1 &kp N2 &kp N3 &kp N4 &kp N5
 #define ___GAMING2_L2___ &kp F1 &kp F2 &kp F3 &kp F4 &kp F5
 #define ___GAMING2_L3___ &kp F11 &kp F12 _______ _______ &kp PSCRN
 
 #define ___GAMING2_R1___ &kp N6 &kp N7 &kp N8 &kp N9 &kp N0
-#define ___GAMING2_R2___ &kp F6 &kp F7 &kp F8 &kp F9 &kp F10
-#define ___GAMING2_R3___ _______ _______ _______ _______ _______
+// hjkl arrows (hold GAMING2 thumb) - mirrors FUNC nav layer; F6-F10 moved to R3
+#define ___GAMING2_R2___ &kp LEFT &kp DOWN &kp UP &kp RIGHT _______
+#define ___GAMING2_R3___ &kp F6 &kp F7 &kp F8 &kp F9 &kp F10
 
 /* --------------------------------------------------------------------------
  * ROGUELIKE LAYER - Extension of Gaming layer - Numpad on right, escape codes back to
@@ -360,16 +361,17 @@
  * --------------------------------------------------------------------------
  * Number row: F1-F10 (since Sofle already has 1-0 on GAMING)
  *
- *  F11   F12   _     _     PrtSc      _     _     _     _     _
- *  _     _     _     _     _          _     _     _     _     _
- *  _     _     _     _     _          _     _     _     _     _
+ *  F9    F10   F11   F12   PrtSc      _     _     _     _     _
+ *  F5    F6    F7    F8     _         LEFT  DOWN  UP    RIGHT _
+ *  F1    F2    F3    F4     _         _     _     _     _     _
  */
-#define ___SOFLE_GAMING2_L1___ &kp F11 &kp F12 _______ _______ &kp PSCRN
-#define ___SOFLE_GAMING2_L2___ _______ _______ _______ _______ _______
-#define ___SOFLE_GAMING2_L3___ _______ _______ _______ _______ _______
+#define ___SOFLE_GAMING2_L1___ &kp F9 &kp F10 &kp F11 &kp F12 &kp PSCRN
+#define ___SOFLE_GAMING2_L2___ &kp F5 &kp F6 &kp F7 &kp F8 _______
+#define ___SOFLE_GAMING2_L3___ &kp F1 &kp F2 &kp F3 &kp F4 _______
 
 #define ___SOFLE_GAMING2_R1___ _______ _______ _______ _______ _______
-#define ___SOFLE_GAMING2_R2___ _______ _______ _______ _______ _______
+// hjkl arrows (hold GAMING2 thumb); F-block on the left mirrors the FUNC layer (QWER/ASDF/ZXCV = F9-12/F5-8/F1-4)
+#define ___SOFLE_GAMING2_R2___ &kp LEFT &kp DOWN &kp UP &kp RIGHT _______
 #define ___SOFLE_GAMING2_R3___ _______ _______ _______ _______ _______
 
 // 6-column expansion for Sofle GAMING2
