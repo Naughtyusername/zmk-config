@@ -75,3 +75,7 @@ just tapping them will chain the sequence
    - [X] ACTION: Add `CONFIG_ZMK_HID_REPORT_TYPE_NKRO=y` to the `.conf` files if NKRO is desired.
 ** [X] Merge `wrappertest` branch
 ** [X] ZMK Studio Integration
+** [ ] Make Bluetooth bonds harder to wipe by accident (noted 2026-12-07)
+   - [ ] In =config/wrappers.dtsi=, =___SYS_L1___= starts with =&bt BT_CLR_ALL=. Swap it for =&bt BT_CLR= (clears only the selected profile).
+   - [ ] The line is shared, so rebuild and flash Sweep, Sofle and Bullet Train.
+** [ ] Research a ZMK dongle for the Sweep (laptop would see a plain USB keyboard)
