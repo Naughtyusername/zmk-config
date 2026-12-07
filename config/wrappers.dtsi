@@ -228,7 +228,7 @@
  *  bootloader system reset  _     _           _     _     _  sys_reset bootloader
  *  holding  tog-base  _     _     _           _     _     _        _    holding
  */
-#define ___SYS_L1___ &bt BT_CLR_ALL &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3
+#define ___SYS_L1___ &bt BT_CLR &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3
 #define ___SYS_L2___ &bootloader &sys_reset    _______ _______ _______
 #define ___SYS_L3___ _______ &tog BASE  _______ _______ _______
 
